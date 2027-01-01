@@ -128,7 +128,7 @@ Common status codes:
 
 ## TryHackMe Lab Evidence
 
-![Burp Suite Repeater Lab](./burp-suite-lab.png)
+![Burp Suite Repeater Lab](assest/burp-suite-lab.png)
 
 ## 7. Importance in Web Penetration Testing
 
