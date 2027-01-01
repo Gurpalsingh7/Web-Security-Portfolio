@@ -126,6 +126,10 @@ Common status codes:
 - Sending requests again.
 - Analysing server responses.
 
+## TryHackMe Lab Evidence
+
+![Burp Suite Repeater Lab](./burp-suite-lab.png)
+
 ## 7. Importance in Web Penetration Testing
 
 Burp Suite is useful for:
