@@ -184,4 +184,4 @@ Through this project, I learned:
 
 ## TryHackMe Lab Evidence
 
-![TryHackMe HTTP Lab](./tryhackme-http-lab.png)
+![TryHackMe HTTP Lab](assest/tryhackme-http-lab.png)
